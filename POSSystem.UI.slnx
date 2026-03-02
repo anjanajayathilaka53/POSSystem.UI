@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="POSSystem.Application/POSSystem.Application.csproj" />
+  <Project Path="POSSystem.Domain/POSSystem.Domain.csproj" />
+  <Project Path="POSSystem.Infrastructure/POSSystem.Infrastructure.csproj" />
+  <Project Path="POSSystem.Shared/POSSystem.Shared.csproj" />
+  <Project Path="POSSystem.UI/POSSystem.UI.csproj" />
+</Solution>
